@@ -1,0 +1,44 @@
+{
+  "checkout": {
+    "validData": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "postalCode": "12345"
+    },
+    "invalidData": {
+      "emptyFirstName": {
+        "firstName": "",
+        "lastName": "Doe",
+        "postalCode": "12345"
+      },
+      "emptyLastName": {
+        "firstName": "John",
+        "lastName": "",
+        "postalCode": "12345"
+      },
+      "emptyPostalCode": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "postalCode": ""
+      }
+    }
+  },
+  "products": {
+    "sauceLabsBackpack": "Sauce Labs Backpack",
+    "sauceLabsBikeLight": "Sauce Labs Bike Light",
+    "sauceLabsBoltTShirt": "Sauce Labs Bolt T-Shirt",
+    "sauceLabsFleeceJacket": "Sauce Labs Fleece Jacket",
+    "sauceLabsOnesie": "Sauce Labs Onesie",
+    "testAllTheThingsTShirt": "Test.allTheThings() T-Shirt (Red)"
+  },
+  "errorMessages": {
+    "lockedUser": "Epic sadface: Sorry, this user has been locked out.",
+    "invalidCredentials": "Epic sadface: Username and password do not match any user in this service",
+    "usernameRequired": "Epic sadface: Username is required",
+    "passwordRequired": "Epic sadface: Password is required",
+    "firstNameRequired": "Error: First Name is required",
+    "lastNameRequired": "Error: Last Name is required",
+    "postalCodeRequired": "Error: Postal Code is required"
+  }
+}
+

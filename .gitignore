@@ -1,0 +1,19 @@
+node_modules/
+.DS_Store
+*.log
+.nyc_output/
+coverage/
+.env
+.env.local
+*.swp
+*.swo
+*~
+
+# Screenshots y videos (se generan al ejecutar)
+# Mantener estructura pero ignorar contenido temporal
+cypress/screenshots/**/*.png
+cypress/reports/**/*.html
+cypress/reports/**/*.json
+cypress/reports/videos/**/*.mp4
+!cypress/screenshots/.gitkeep
+!cypress/reports/.gitkeep

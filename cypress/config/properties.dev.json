@@ -1,0 +1,46 @@
+{
+  "baseUrl": "https://www.saucedemo.com",
+  "apiUrl": "https://www.saucedemo.com",
+  "timeout": {
+    "default": 10000,
+    "element": 5000,
+    "pageLoad": 30000,
+    "api": 15000
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "users": {
+    "standard": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "locked": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    "problem": {
+      "username": "problem_user",
+      "password": "secret_sauce"
+    },
+    "performance": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce"
+    },
+    "error": {
+      "username": "error_user",
+      "password": "secret_sauce"
+    },
+    "visual": {
+      "username": "visual_user",
+      "password": "secret_sauce"
+    }
+  },
+  "testData": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "postalCode": "12345"
+  }
+}
+
